@@ -63,7 +63,7 @@ External Validation Dataset:
 
 The external α-glucosidase inhibitor dataset used in this work was collected from the published literature and prepared following the protocol described in our paper (https://www.sciencedirect.com/science/article/pii/S2405580825000822).
 
-## :app: App
+## App
 
 TriBind includes an interactive web application built with Streamlit.
 ### Running the Application
@@ -74,6 +74,7 @@ of the TriBind repository and run:
 
 ```bash
 streamlit run App.py
+```
 
 ##  :file_folder: Repository Structure
 
