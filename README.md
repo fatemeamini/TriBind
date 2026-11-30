@@ -8,7 +8,7 @@ A Tri-Branch Graph Neural Network Integrating Protein Surface Features and Inter
 
 - [About](#beginner-note)
 - [Dataset](#-dataset)
-- [App](#-app)
+- [App](#app)
 - [Repository Structure](#file_folder-repository-structure)
 - [Usage](#zap-usage)
   - [Data preprocessing](#1-data-preprocessing)
