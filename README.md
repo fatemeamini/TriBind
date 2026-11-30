@@ -8,6 +8,7 @@ A Tri-Branch Graph Neural Network Integrating Protein Surface Features and Inter
 
 - [About](#beginner-note)
 - [Dataset](#-dataset)
+- [App](#-app)
 - [Repository Structure](#file_folder-repository-structure)
 - [Usage](#zap-usage)
   - [Data preprocessing](#1-data-preprocessing)
@@ -62,6 +63,17 @@ External Validation Dataset:
 
 The external α-glucosidase inhibitor dataset used in this work was collected from the published literature and prepared following the protocol described in our paper (https://www.sciencedirect.com/science/article/pii/S2405580825000822).
 
+## :app: App
+
+TriBind includes an interactive web application built with Streamlit.
+### Running the Application
+
+After installing the required dependencies and activating the
+appropriate Conda environment, navigate to the root directory
+of the TriBind repository and run:
+
+```bash
+streamlit run App.py
 
 ##  :file_folder: Repository Structure
 
