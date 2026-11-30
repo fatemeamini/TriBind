@@ -1,7 +1,7 @@
 # TriBind
 A Tri-Branch Graph Neural Network Integrating Protein Surface Features and Interaction Geometry for Binding Affinity Prediction
 
-<img width="2809" height="1982" alt="Protein Branch (5)-1" src="https://github.com/user-attachments/assets/c2ee75dc-a0bb-4c41-b032-e59df80d131b" />
+<img width="2809" height="1982" alt="Graphical Abstract new_" src="https://github.com/user-attachments/assets/1670c1aa-4b66-417b-9530-fbd53fd7710d" />
 
 
 ## :ledger: Index
